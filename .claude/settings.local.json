@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(nohup python3 -m http.server 8935)",
+      "Bash(curl -sI http://localhost:8935/index.html)",
+      "Bash(pkill -f \"http.server 8935\")",
+      "Bash(python3 -c ' *)",
+      "Bash(nohup python3 -m http.server 8936)",
+      "Bash(curl -sI http://localhost:8936/index.html)",
+      "Bash(curl -sI http://localhost:8936/robots.txt)",
+      "Bash(curl -sI http://localhost:8936/sitemap.xml)",
+      "Bash(curl -sI http://localhost:8936/favicon.svg)",
+      "Bash(pkill -f \"http.server 8936\")",
+      "Bash(python3 -c \"import PIL; print\\(PIL.__version__\\)\")"
+    ]
+  }
+}
