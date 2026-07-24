@@ -21,18 +21,39 @@ var doctor = {
   nmc: '14450',
   mbbs: 'MBBS from Manipal College of Medical Sciences (MCOMS), Pokhara, Nepal',
   md: 'MD in Psychiatry from B.P. Koirala Institute of Health Sciences (BPKIHS), Ghopa, Dharan, Nepal',
-  phone: '985-2633744',
-  email: 'shashankrajpokharel@gmail.com',
+  phone: '980-4313744',
+  email: 'shashankpokharel744@gmail.com',
   schedule: [
-    { time: '9:00 AM to 11:00 AM', places: ['Timsina Pharmacy, Bhadrapur', 'Kripa Pharmacy, Chandragadhi'] },
-    { time: '2:00 PM to 5:00 PM', places: ['Kankai Hospital, Birtamode'] }
-  ]
+    { time: '9:00 AM to 10:00 AM', places: ['Kripa Pharmacy', 'Nava Durga Pharmacy', 'Panta Pharmacy', 'Jhapa Chowk'] },
+    { time: '10:00 AM to 11:00 AM', places: ['Timsina Pharmacy'] },
+    { time: '12:30 PM to 1:30 PM', places: ['Timsina Pharmacy', 'Kripa Pharmacy', 'Nava Durga Pharmacy'] }
+  ],
+  experience: [
+    { years: '2008 - 2014', place: 'Manipal College of Medical Sciences, Pokhara' },
+    { years: '2016 - 2020', place: 'B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan' },
+    { years: '2020 - 2021', place: 'Ilam Hospital, Ilam' },
+    { years: '2021 - 2023', place: 'Mechi Zonal Hospital (Mechi Anchal Hospital), Bhadrapur' },
+    { years: '2022 - 2026', place: 'Kankai Hospital, Birtamode' }
+  ],
+  article: {
+    title: 'World Suicide Prevention Day 2020',
+    source: 'The Himalayan Times',
+    url: 'https://thehimalayantimes.com/kathmandu/world-suicide-prevention-day-2020'
+  }
 };
 
 function scheduleText() {
   return doctor.schedule
     .map(function (s) {
       return s.time + ' — ' + s.places.join(' & ');
+    })
+    .join('\n');
+}
+
+function experienceText() {
+  return doctor.experience
+    .map(function (e) {
+      return e.years + ' — ' + e.place;
     })
     .join('\n');
 }
@@ -86,6 +107,18 @@ var rules = [
     }
   },
   {
+    keywords: ['experience', 'career', 'worked', 'work', 'hospitals', 'history', 'timeline'],
+    reply: function () {
+      return doctor.name + '’s work experience:\n' + experienceText();
+    }
+  },
+  {
+    keywords: ['article', 'publication', 'publications', 'media', 'press', 'news', 'suicide', 'himalayan'],
+    reply: function () {
+      return doctor.name + ' was featured in ' + doctor.article.source + ': "' + doctor.article.title + '"\n' + doctor.article.url;
+    }
+  },
+  {
     keywords: ['who', 'name'],
     reply: function () {
       return 'This is the assistant for ' + doctor.name + ', a ' + doctor.specialization + ' (NMC Reg. No: ' + doctor.nmc + ').';
@@ -126,7 +159,7 @@ var chatbotForm = document.getElementById('chatbotForm');
 var chatbotInput = document.getElementById('chatbotInput');
 var chatbotQuick = document.getElementById('chatbotQuick');
 
-var quickQuestions = ['What is his timing?', 'Where can I meet him?', 'Contact details?'];
+var quickQuestions = ['What is his timing?', 'Where can I meet him?', 'Contact details?', 'Work experience?'];
 
 function addMessage(text, sender) {
   var div = document.createElement('div');

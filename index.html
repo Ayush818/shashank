@@ -43,8 +43,8 @@
       "name": "Dr. Shashank Raj Pokhrel",
       "url": "https://www.shashankrajpokharel.com.np/",
       "image": "https://www.shashankrajpokharel.com.np/photo.jpg",
-      "telephone": "+977-9852633744",
-      "email": "mailto:shashankrajpokharel@gmail.com",
+      "telephone": "+977-9804313744",
+      "email": "mailto:shashankpokharel744@gmail.com",
       "medicalSpecialty": ["Psychiatric", "Neurologic"],
       "identifier": {
         "@type": "PropertyValue",
@@ -62,7 +62,17 @@
           "name": "B.P. Koirala Institute of Health Sciences (BPKIHS)",
           "address": "Ghopa, Dharan, Nepal"
         }
-      ]
+      ],
+      "subjectOf": {
+        "@type": "NewsArticle",
+        "headline": "World Suicide Prevention Day 2020",
+        "url": "https://thehimalayantimes.com/kathmandu/world-suicide-prevention-day-2020",
+        "publisher": {
+          "@type": "Organization",
+          "name": "The Himalayan Times"
+        },
+        "datePublished": "2020-09-10"
+      }
     },
     {
       "@type": "MedicalBusiness",
@@ -74,12 +84,20 @@
         "addressRegion": "Jhapa District",
         "addressCountry": "NP"
       },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "09:00",
-        "closes": "11:00"
-      }
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "10:00",
+          "closes": "11:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "12:30",
+          "closes": "13:30"
+        }
+      ]
     },
     {
       "@type": "MedicalBusiness",
@@ -91,11 +109,68 @@
         "addressRegion": "Jhapa District",
         "addressCountry": "NP"
       },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "10:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "12:30",
+          "closes": "13:30"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "Nava Durga Pharmacy",
+      "employee": { "@id": "https://www.shashankrajpokharel.com.np/#physician" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jhapa District",
+        "addressCountry": "NP"
+      },
+      "openingHoursSpecification": [
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "09:00",
+          "closes": "10:00"
+        },
+        {
+          "@type": "OpeningHoursSpecification",
+          "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+          "opens": "12:30",
+          "closes": "13:30"
+        }
+      ]
+    },
+    {
+      "@type": "MedicalBusiness",
+      "name": "Panta Pharmacy",
+      "employee": { "@id": "https://www.shashankrajpokharel.com.np/#physician" },
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jhapa District",
+        "addressCountry": "NP"
+      },
       "openingHoursSpecification": {
         "@type": "OpeningHoursSpecification",
         "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
         "opens": "09:00",
-        "closes": "11:00"
+        "closes": "10:00"
+      }
+    },
+    {
+      "@type": "Place",
+      "name": "Jhapa Chowk",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Jhapa District",
+        "addressCountry": "NP"
       }
     },
     {
@@ -107,12 +182,6 @@
         "addressLocality": "Birtamode",
         "addressRegion": "Jhapa District",
         "addressCountry": "NP"
-      },
-      "openingHoursSpecification": {
-        "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Sunday", "Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
-        "opens": "14:00",
-        "closes": "17:00"
       }
     }
   ]
@@ -123,7 +192,7 @@
 
 <header class="site-header">
   <div class="container header-inner">
-    <a href="#home" class="logo">Dr. Shashank Raj Pokhrel</a>
+    <a href="#home" class="logo">Dr. S. R. Pokhrel</a>
 
     <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
       <span></span><span></span><span></span>
@@ -132,8 +201,11 @@
     <nav class="site-nav" id="siteNav">
       <a href="#home">Home</a>
       <a href="#about">About</a>
+      <a href="#milestones">Milestones</a>
       <a href="#qualifications">Qualifications</a>
+      <a href="#experience">Experience</a>
       <a href="#schedule">Schedule</a>
+      <a href="#media">Media</a>
       <a href="#contact">Contact</a>
     </nav>
   </div>
@@ -159,6 +231,11 @@
           <a href="#schedule" class="btn btn-primary">See Availability</a>
           <a href="#contact" class="btn btn-outline">Contact</a>
         </div>
+        <div class="trust-strip">
+          <span class="trust-badge"><span class="dot"></span>NMC Reg. No: 14450</span>
+          <span class="trust-badge"><span class="dot"></span>MD &ndash; Psychiatry (BPKIHS)</span>
+          <span class="trust-badge"><span class="dot"></span>Neuropsychiatry Specialist</span>
+        </div>
       </div>
     </div>
   </section>
@@ -175,6 +252,25 @@
     </div>
   </section>
 
+  <section id="milestones" class="section">
+    <div class="container">
+      <h2 class="section-title">Milestones</h2>
+      <p class="about-text milestones-intro">
+        Dr. Pokhrel with his wife and son at his MD (Psychiatry) graduation
+        ceremony, B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan.
+      </p>
+      <div class="gallery">
+        <figure class="gallery-item">
+          <img src="graduation-1.jpg" alt="Dr. Shashank Raj Pokhrel with his wife and son at his MD graduation ceremony" loading="lazy">
+          <figcaption>MD Graduation &ndash; BPKIHS, Dharan</figcaption>
+        </figure>
+        <figure class="gallery-item">
+          <img src="graduation-2.jpg" alt="Dr. Shashank Raj Pokhrel with his family after his MD graduation ceremony" loading="lazy">
+          <figcaption>With family, MD Graduation Day</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
 
   <section id="qualifications" class="section section-alt">
     <div class="container">
@@ -199,24 +295,73 @@
     </div>
   </section>
 
-  <section id="schedule" class="section">
+  <section id="experience" class="section">
+    <div class="container">
+      <h2 class="section-title">Work Experience</h2>
+      <ol class="timeline">
+        <li class="timeline-item">
+          <span class="timeline-year">2008 &ndash; 2014</span>
+          <span class="timeline-place">Manipal College of Medical Sciences, Pokhara</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-year">2016 &ndash; 2020</span>
+          <span class="timeline-place">B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-year">2020 &ndash; 2021</span>
+          <span class="timeline-place">Ilam Hospital, Ilam</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-year">2021 &ndash; 2023</span>
+          <span class="timeline-place">Mechi Zonal Hospital (Mechi Anchal Hospital), Bhadrapur</span>
+        </li>
+        <li class="timeline-item">
+          <span class="timeline-year">2022 &ndash; 2026</span>
+          <span class="timeline-place">Kankai Hospital, Birtamode</span>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="schedule" class="section section-alt">
     <div class="container">
       <h2 class="section-title">Working Hours &amp; Locations</h2>
       <div class="schedule-grid">
         <div class="schedule-card">
-          <div class="schedule-time">9:00 AM &ndash; 11:00 AM</div>
+          <div class="schedule-time">9:00 AM &ndash; 10:00 AM</div>
           <ul class="schedule-places">
-            <li>Timsina Pharmacy, Bhadrapur</li>
-            <li>Kripa Pharmacy, Chandragadhi</li>
+            <li>Kripa Pharmacy</li>
+            <li>Nava Durga Pharmacy</li>
+            <li>Panta Pharmacy</li>
+            <li>Jhapa Chowk</li>
           </ul>
         </div>
         <div class="schedule-card">
-          <div class="schedule-time">2:00 PM &ndash; 5:00 PM</div>
+          <div class="schedule-time">10:00 AM &ndash; 11:00 AM</div>
           <ul class="schedule-places">
-            <li>Kankai Hospital, Birtamode</li>
+            <li>Timsina Pharmacy</li>
+          </ul>
+        </div>
+        <div class="schedule-card">
+          <div class="schedule-time">12:30 PM &ndash; 1:30 PM</div>
+          <ul class="schedule-places">
+            <li>Timsina Pharmacy</li>
+            <li>Kripa Pharmacy</li>
+            <li>Nava Durga Pharmacy</li>
           </ul>
         </div>
       </div>
+    </div>
+  </section>
+
+  <section id="media" class="section">
+    <div class="container">
+      <h2 class="section-title">Media &amp; Publications</h2>
+      <a class="media-card" href="https://thehimalayantimes.com/kathmandu/world-suicide-prevention-day-2020" target="_blank" rel="noopener noreferrer">
+        <span class="media-source">The Himalayan Times</span>
+        <span class="media-title">World Suicide Prevention Day 2020</span>
+        <span class="media-detail">Featured commentary on mental health and suicide prevention in Nepal &mdash; September 10, 2020</span>
+      </a>
     </div>
   </section>
 
@@ -224,13 +369,13 @@
     <div class="container">
       <h2 class="section-title">Contact</h2>
       <div class="contact-grid">
-        <a class="contact-item" href="tel:+9779852633744">
+        <a class="contact-item" href="tel:+9779804313744">
           <span class="contact-label">Phone</span>
-          <span class="contact-value">985-2633744</span>
+          <span class="contact-value">980-4313744</span>
         </a>
-        <a class="contact-item" href="mailto:shashankrajpokharel@gmail.com">
+        <a class="contact-item" href="mailto:shashankpokharel744@gmail.com">
           <span class="contact-label">Email</span>
-          <span class="contact-value">shashankrajpokharel@gmail.com</span>
+          <span class="contact-value">shashankpokharel744@gmail.com</span>
         </a>
       </div>
     </div>
@@ -245,11 +390,13 @@
 </footer>
 
 <!-- Chatbot widget -->
-<button id="chatbotToggle" class="chatbot-toggle" aria-label="Open chat">
-  <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="2">
-    <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/>
-  </svg>
-</button>
+<div class="chatbot-launcher">
+  <span class="chatbot-label" id="chatbotLabel">Ask me his timing &amp; location</span>
+  <button id="chatbotToggle" class="chatbot-toggle" aria-label="Open chat">
+    <span class="chatbot-toggle-ring"></span>
+    <span class="chatbot-toggle-emoji" aria-hidden="true">&#128105;&zwj;&#9877;&#65039;</span>
+  </button>
+</div>
 
 <div id="chatbotWindow" class="chatbot-window">
   <div class="chatbot-header">
