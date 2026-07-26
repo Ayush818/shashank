@@ -16,7 +16,7 @@ siteNav.querySelectorAll('a').forEach(function (link) {
 
 /* ---------- Doctor data ---------- */
 var doctor = {
-  name: 'Dr. Shashank Raj Pokhrel',
+  name: 'Dr. Shashank Raj Pokharel',
   specialization: 'Neuropsychiatrist',
   nmc: '14450',
   mbbs: 'MBBS from Manipal College of Medical Sciences (MCOMS), Pokhara, Nepal',
@@ -26,14 +26,15 @@ var doctor = {
   schedule: [
     { time: '9:00 AM to 10:00 AM', places: ['Kripa Pharmacy', 'Nava Durga Pharmacy', 'Panta Pharmacy', 'Jhapa Chowk'] },
     { time: '10:00 AM to 11:00 AM', places: ['Timsina Pharmacy'] },
-    { time: '12:30 PM to 1:30 PM', places: ['Timsina Pharmacy', 'Kripa Pharmacy', 'Nava Durga Pharmacy'] }
+    { time: '12:30 PM to 1:30 PM', places: ['Timsina Pharmacy', 'Kripa Pharmacy', 'Nava Durga Pharmacy'] },
+    { time: '2:00 PM to 5:00 PM', places: ['Kankai Hospital, Birtamode (Medical Director)'] }
   ],
   experience: [
     { years: '2008 - 2014', place: 'Manipal College of Medical Sciences, Pokhara' },
     { years: '2016 - 2020', place: 'B.P. Koirala Institute of Health Sciences (BPKIHS), Dharan' },
     { years: '2020 - 2021', place: 'Ilam Hospital, Ilam' },
     { years: '2021 - 2023', place: 'Mechi Zonal Hospital (Mechi Anchal Hospital), Bhadrapur' },
-    { years: '2022 - 2026', place: 'Kankai Hospital, Birtamode' }
+    { years: '2022 - 2026', place: 'Kankai Hospital, Birtamode — Medical Director' }
   ],
   article: {
     title: 'World Suicide Prevention Day 2020',
